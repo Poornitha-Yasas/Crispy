@@ -3,792 +3,553 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crispy — Artisan Chicken Burgers &amp; Kitchen</title>
+  <meta name="description" content="Savor double-crunch crispy chicken burgers, stone-baked pizzas, and oven-baked wings in Piliyandala. Order online or reserve a table.">
 
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Crispy - Chicken Burgers</title>
-  <meta name="title" content="Crispy - Chicken Burgers">
-  <meta name="description" content="This is a food html template made by poornithayasas">
-
-  <!-- 
-    - favicon
-  -->
   <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
 
-  <!-- 
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Open+Sans:wght@400;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- 
-    - custom css link
-  -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!-- 
-    - preload images
-  -->
   <link rel="preload" as="image" href="./assets/images/hero-1.jpg">
-  <link rel="preload" as="image" href="./assets/images/hero-shape-1.png">
-  <link rel="preload" as="image" href="./assets/images/hero-shape-2.png">
-
 </head>
 
 <body id="top">
 
-  <!-- 
-    - #HEADER
-  -->
+  <!-- HEADER -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
 
-  <header class="header" data-header>
-    <div class="container">
-
-      <a href="#" class="logo">
-        <img src="./assets/images/logo.svg" width="130" height="45" alt="Crispy home">
+      <a href="#top" class="brand-logo" aria-label="Crispy home">
+        <img src="./assets/images/logo.svg" width="126" height="44" alt="Crispy">
       </a>
 
-      <nav class="navbar" data-navbar>
+      <nav class="site-nav" data-navbar aria-label="Primary navigation">
+        <div class="nav-drawer-head">
+          <a href="#top" class="brand-logo" data-nav-link>
+            <img src="./assets/images/logo.svg" width="120" height="42" alt="Crispy">
+          </a>
+          <button type="button" class="icon-btn" aria-label="Close navigation menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
 
-        <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
-          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
-        </button>
-
-        <a href="#" class="nav-logo">
-          <img src="./assets/images/logo.svg" width="175" height="61" alt="Crispy home">
-        </a>
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link" data-nav-link>Home</a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link" data-nav-link>Menu</a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link" data-nav-link>About</a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link" data-nav-link>Shop</a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link" data-nav-link>Blog</a>
-          </li>
-
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link active" data-nav-link>Home</a></li>
+          <li><a href="#categories" class="nav-link" data-nav-link>Categories</a></li>
+          <li><a href="#menu" class="nav-link" data-nav-link>Menu</a></li>
+          <li><a href="#about" class="nav-link" data-nav-link>About</a></li>
+          <li><a href="#journal" class="nav-link" data-nav-link>Journal</a></li>
         </ul>
 
-        <a href="#" class="btn">
-          <span class="span">Book A Table</span>
-
-          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-        </a>
-
+        <div class="nav-drawer-cta">
+          <a href="tel:+94766889001" class="nav-phone-link">
+            <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+            <span>+94 76 688 9001</span>
+          </a>
+          <a href="#reservation" class="btn btn-primary btn-block" data-nav-link>
+            <span>Book a Table</span>
+            <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+          </a>
+        </div>
       </nav>
 
-      <div class="header-action">
-        <a href="tel:0766889001" class="call">
+      <div class="header-actions">
+        <a href="tel:+94766889001" class="header-phone" aria-label="Call Crispy at 076 688 9001">
           <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
-
-          <span class="span">076 688 9001</span>
+          <span>076 688 9001</span>
         </a>
 
-        <a href="#" class="btn">
-          <span class="span">Book A Table</span>
+        <button type="button" class="icon-btn" aria-label="My orders and bookings" title="My Orders &amp; Bookings" data-open-modal="activity">
+          <ion-icon name="receipt-outline" aria-hidden="true"></ion-icon>
+          <span class="badge" data-activity-badge hidden>0</span>
+        </button>
 
-          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+        <button type="button" class="cart-pill-btn" aria-label="Open order cart" data-cart-open>
+          <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+          <span class="cart-pill-label" data-header-cart-total>$0.00</span>
+          <span class="cart-pill-count" data-cart-badge>0</span>
+        </button>
+
+        <a href="#reservation" class="btn btn-primary btn-sm header-book-btn">
+          <span>Book a Table</span>
         </a>
+
+        <button type="button" class="icon-btn nav-toggle-btn" aria-label="Open navigation menu" data-nav-toggler>
+          <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+        </button>
       </div>
-
-      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
-        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
-      </button>
-
-      <div class="overlay" data-overlay data-nav-toggler></div>
 
     </div>
   </header>
 
-
-
-
+  <div class="nav-backdrop" data-overlay></div>
 
   <main>
-    <article>
 
-      <!-- 
-        - #HERO
-      -->
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Welcome to Crispy">
+      <div class="container hero-grid">
 
-      <section class="hero" aria-label="home">
-        <div class="container">
-
-          <div class="hero-content">
-
-            <h1 class="h1 title hero-title">Crispy Chicken Burgers</h1>
-
-            <p class="section-text">
-              Savor the crunch of our perfectly crispy chicken burgers, made with fresh ingredients and packed with flavor. A bite of happiness in every bun!
-            </p>
-
-            <div class="wrapper">
-              <img src="./assets/images/down-arrow.png" width="40" height="40" alt="arrow" class="arrow">
-
-              <a href="#" class="btn">
-                <span class="span">Order Now</span>
-
-                <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-              </a>
-            </div>
-
+        <div class="hero-copy" data-reveal>
+          <div class="hero-eyebrow">
+            <span class="status-dot" data-hero-status-dot></span>
+            <span data-hero-status-text>Freshly Made in Piliyandala</span>
           </div>
 
-          <figure class="hero-banner img-holder" style="--width: 632; --height: 606;">
-            <img src="./assets/images/hero-1.jpg" width="632" height="606" alt="hero banner" class="img-cover">
-          </figure>
-
-          <img src="./assets/images/hero-shape-1.png" width="490" height="455" alt="shape" class="shape shape-1">
-
-          <img src="./assets/images/hero-shape-2.png" width="512" height="512" alt="shape" class="shape shape-2">
-
-          <img src="./assets/images/line-1.png" width="630" height="506" alt="line" class="shape shape-3">
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #POPULAR
-      -->
-
-      <section class="section popular" aria-labelledby="popular-label">
-        <div class="container">
-
-          <p class="section-subtitle text-center" id="popular-label">Our Popular Food</p>
-
-          <h2 class="h2 title section-title text-center">
-            Best Category Foods Menu
-          </h2>
-
-          <ul class="grid-list">
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-1.png" width="85" height="85" loading="lazy" alt="Pizza">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Pizza</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-2.png" width="85" height="85" loading="lazy" alt="Burger">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Burger</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-3.png" width="85" height="85" loading="lazy" alt="Bread">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Bread</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-4.png" width="85" height="85" loading="lazy" alt="Seafoods">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Seafoods</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-5.png" width="85" height="85" loading="lazy" alt="Coffee">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Coffee</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-icon">
-                  <img src="./assets/images/icon-6.png" width="85" height="85" loading="lazy" alt="Chicken">
-                </figure>
-
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Chicken</a>
-                </h3>
-
-                <a href="#" class="card-btn" aria-label="View all product">
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #MENU
-      -->
-
-      <section class="section menu" aria-labelledby="menu-label">
-        <div class="container">
-
-          <p class="section-subtitle text-center" id="menu-label">Best Food Menu</p>
-
-          <h2 class="title h2 section-title text-center">
-            Choose Your Best Menus
-          </h2>
-
-          <div class="section-wrapper">
-            <figure class="menu-banner img-holder" style="--width: 540; --height: 790;">
-              <img src="./assets/images/menu-banner.jpg" width="540" height="790" loading="lazy" alt="menu banner"
-                class="img-cover">
-            </figure>
-
-            <ul class="grid-list">
-
-              <li class="menu-item">
-
-                <figure class="item-banner">
-                  <img src="./assets/images/menu-1.png" width="150" height="150" loading="lazy" alt="Hamburger">
-                </figure>
-
-                <div class="item-content">
-
-                  <div class="title h3 title-wrapper">
-                    <h3>
-                      <a href="#" class="item-title">Hamburger</a>
-                    </h3>
-
-                    <span class="separator"></span>
-
-                    <span class="price">$25</span>
-                  </div>
-
-                  <p class="menu-text">
-                    Classic burger with fresh veggies and a soft bun.
-                  </p>
-
-                  <div class="rating-wrapper">
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-
-                    <p class="rating-text">(5k Reviews)</p>
-                  </div>
-
-                </div>
-
-              </li>
-
-              <li class="menu-item">
-
-                <figure class="item-banner">
-                  <img src="./assets/images/menu-2.png" width="150" height="150" loading="lazy" alt="Pizza">
-                </figure>
-
-                <div class="item-content">
-
-                  <div class="title h3 title-wrapper">
-                    <h3>
-                      <a href="#" class="item-title">Pizza</a>
-                    </h3>
-
-                    <span class="separator"></span>
-
-                    <span class="price">$63</span>
-                  </div>
-
-                  <p class="menu-text">
-                    Delicious pizza with cheesy and flavorful toppings.
-                  </p>
-
-                  <div class="rating-wrapper">
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-
-                    <p class="rating-text">(5k Reviews)</p>
-                  </div>
-
-                </div>
-
-              </li>
-
-              <li class="menu-item">
-
-                <figure class="item-banner">
-                  <img src="./assets/images/menu-3.png" width="150" height="150" loading="lazy"
-                    alt="Baked Chicken Wings">
-                </figure>
-
-                <div class="item-content">
-
-                  <div class="title h3 title-wrapper">
-                    <h3>
-                      <a href="#" class="item-title">Baked Chicken Wings</a>
-                    </h3>
-
-                    <span class="separator"></span>
-
-                    <span class="price">$199</span>
-                  </div>
-
-                  <p class="menu-text">
-                    Tasty baked chicken wings with a side of sauce.
-                  </p>
-
-                  <div class="rating-wrapper">
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-
-                    <p class="rating-text">(5k Reviews)</p>
-                  </div>
-
-                </div>
-
-              </li>
-
-              <li class="menu-item">
-
-                <figure class="item-banner">
-                  <img src="./assets/images/menu-4.png" width="150" height="150" loading="lazy" alt="Seafood Pizza">
-                </figure>
-
-                <div class="item-content">
-
-                  <div class="title h3 title-wrapper">
-                    <h3>
-                      <a href="#" class="item-title">Seafood Pizza</a>
-                    </h3>
-
-                    <span class="separator"></span>
-
-                    <span class="price">$352</span>
-                  </div>
-
-                  <p class="menu-text">
-                    Seafood-topped pizza with a crispy crust.
-                  </p>
-
-                  <div class="rating-wrapper">
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-
-                    <p class="rating-text">(5k Reviews)</p>
-                  </div>
-
-                </div>
-
-              </li>
-
-            </ul>
-          </div>
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #SCHEDULE
-      -->
-
-      <section class="section schedule" aria-labelledby="schedule-label">
-        <div class="container">
-
-          <div class="schedule-content">
-
-            <p class="section-subtitle" id="schedule-label">Working Hour</p>
-
-            <h2 class="h2 title section-title">
-              Enjoy Our Foods From 6 Days In a Week
-            </h2>
-
-            <ul class="schedule-list">
-
-              <li class="schedule-item">
-
-                <p class="h4 title">Monday - Friday</p>
-
-                <div class="separator"></div>
-
-                <div class="time title">04pm-12pm</div>
-
-              </li>
-
-              <li class="schedule-item">
-
-                <p class="h4 title">Saturday</p>
-
-                <div class="separator"></div>
-
-                <div class="time title">07am-12pm</div>
-
-              </li>
-
-              <li class="schedule-item">
-
-                <p class="h4 title">Sunday</p>
-
-                <div class="separator"></div>
-
-                <div class="time title">Closed</div>
-
-              </li>
-
-            </ul>
-
-          </div>
-
-          <div class="schedule-banner">
-            <figure class="img-holder">
-              <img src="./assets/images/schedule-banner.jpg" width="960" height="640" loading="lazy"
-                alt="schedule banner" class="img-cover">
-            </figure>
-          </div>
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #RESERVATION
-      -->
-
-      <section class="section reservation" aria-labelledby="reservation-label">
-        <div class="container">
-
-          <figure class="reservation-banner img-holder" style="--width: 630; --height: 730;">
-            <img src="./assets/images/reservation-banner.jpg" width="630" height="730" loading="lazy"
-              alt="Reservation banner" class="img-cover">
-          </figure>
-
-          <div class="reservation-content">
-
-            <p class="section-subtitle" id="reservation-label">Booking Table</p>
-
-            <h2 class="h2 title section-title">Make A Reservations</h2>
-
-            <p class="section-text">
-              Plan your perfect dining experience with us. Select your party size, preferred date, and time to secure your table. We look forward to serving you an unforgettable meal.
-            </p>
-
-            <form action="./index.html" method="get" class="booking-form">
-
-              <div class="input-wrapper">
-                <input type="text" name="name" placeholder="Person" autocomplete="off" class="input-field">
-
-                <ion-icon name="person-outline"></ion-icon>
-              </div>
-
-              <div class="input-wrapper">
-                <input type="text" name="date" placeholder="Reserved Date" autocomplete="off" class="input-field">
-
-                <ion-icon name="calendar-outline"></ion-icon>
-              </div>
-
-              <div class="input-wrapper">
-                <input type="text" name="time" placeholder="Reservations time" autocomplete="off" class="input-field">
-
-                <ion-icon name="time-outline"></ion-icon>
-              </div>
-
-              <button type="submit" class="btn">
-                <span class="span">Book A Table</span>
-
-                <ion-icon name="arrow-forward-outline"></ion-icon>
-              </button>
-
-            </form>
-
-          </div>
-
-          <img src="./assets/images/line-1.png" width="630" height="506" loading="lazy" alt="shape" class="shape">
-
-        </div>
-      </section>
-
-    </article>
-  </main>
-
-
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
-  <footer class="footer">
-
-    <div class="section footer-top">
-      <div class="container">
-
-        <div class="footer-brand">
-
-          <a href="#" class="logo">
-            <img src="./assets/images/logo.svg" width="170" height="61" loading="lazy" alt="Crispy home">
-          </a>
-
-          <p class="footer-text">
-            Bringing delicious flavors to your table with every bite.
+          <h1 class="display-title">
+            Crispy Chicken Burgers, <span class="text-accent">Crafted Fresh.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Double-dredged buttermilk chicken, toasted brioche buns, stone-baked pizzas, and smoky house sauces—cooked to order for dine-in, pickup, or fast local delivery.
           </p>
 
-          <form action="./index.html" method="get" class="footer-form">
-            <input type="email" name="email_address" placeholder="Email Address" autocomplete="off"
-              class="footer-input">
-
-            <button type="submit" class="form-btn" aria-label="Subscribe">
-              <ion-icon name="arrow-forward"></ion-icon>
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">
+              <span>Order Online</span>
+              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </a>
+            <a href="#reservation" class="btn btn-secondary">
+              <span>Book a Table</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-open-modal="offers">
+              <ion-icon name="pricetag-outline" aria-hidden="true"></ion-icon>
+              <span>Offers</span>
             </button>
-          </form>
+          </div>
 
+          <ul class="hero-metrics" aria-label="Restaurant highlights">
+            <li>
+              <strong>4.9 ★</strong>
+              <span>5k+ Guest Reviews</span>
+            </li>
+            <li>
+              <strong>15 min</strong>
+              <span>Fresh Kitchen Prep</span>
+            </li>
+            <li>
+              <strong>Free</strong>
+              <span>Delivery Over $30</span>
+            </li>
+          </ul>
         </div>
 
-        <ul class="footer-list">
+        <div class="hero-visual" data-reveal>
+          <figure class="hero-photo-frame">
+            <img src="./assets/images/hero-1.jpg" width="632" height="606" alt="Signature Crispy Chicken Burger served fresh" class="img-cover">
+          </figure>
 
-          <li>
-            <p class="title footer-list-title">Quick Links</p>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">About Us</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Shop Online</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Menu Highlights</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Special Offers</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Explore Recipes</a>
-          </li>
-
-        </ul>
-
-        <ul class="footer-list">
-
-          <li>
-            <p class="title footer-list-title">Products</p>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Classic Burgers</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Chicken Delights</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Fresh Pizzas</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Brownies</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Ice Cream Treats</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Seafood Specialties</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Spicy Wings</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Garlic Bread</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Grilled Sandwiches</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Loaded Nachos</a>
-          </li>
-
-        </ul>
-
-        <ul class="footer-list">
-
-          <li>
-
-            <p class="list-subtitle">Call for order:</p>
-
-            <a href="tel:+125865892" class="title call">+94 76 688 9001</a>
-
-            <a href="mailto:hello@crispy.com" class="email contact-text">hello@crispy.com</a>
-
-          </li>
-
-          <li>
-            <p class="list-subtitle">Location :</p>
-
-            <address class="contact-text">
-              318/01/01, Lihini Gardens, Gonamadiththa ,Piliyandala.
-            </address>
-          </li>
-
-        </ul>
+          <div class="hero-float-card">
+            <img src="./assets/images/menu-1.png" width="56" height="56" alt="" aria-hidden="true" class="hero-float-thumb">
+            <div>
+              <p class="hero-float-kicker">House Signature</p>
+              <p class="hero-float-title">Crispy Chicken Burger</p>
+              <p class="hero-float-meta">$12.50 · Ready in 15 min</p>
+            </div>
+            <button type="button" class="icon-btn icon-btn-accent" aria-label="Quick add Crispy Chicken Burger" data-quick-add="crispy-chicken-burger">
+              <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+            </button>
+          </div>
+        </div>
 
       </div>
-    </div>
+    </section>
 
-    <div class="footer-bottom">
+    <!-- CATEGORIES -->
+    <section class="section categories-section" id="categories" aria-labelledby="categories-heading">
       <div class="container">
 
-        <p class="copyright text-center">
-          &copy; 2024 poornithayasas, All Rights Reserved
-        </p>
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Explore by Craving</p>
+          <h2 class="section-title" id="categories-heading">Popular Food Categories</h2>
+        </div>
 
-        <ul class="footer-bottom-list">
-
-          <li>
-            <a href="#" class="footer-bottom-link">Setting & Privacy</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-bottom-link">Faqs</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-bottom-link">Food Menu</a>
-          </li>
-
+        <ul class="category-grid" data-category-list>
+          <!-- Rendered by app.js -->
         </ul>
 
       </div>
-    </div>
+    </section>
 
+    <!-- INTERACTIVE MENU -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+
+        <div class="section-head section-head-split" data-reveal>
+          <div>
+            <p class="eyebrow">Fresh From The Kitchen</p>
+            <h2 class="section-title" id="menu-heading">Choose Your Favorites</h2>
+          </div>
+
+          <div class="search-field">
+            <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+            <input type="search" placeholder="Search burgers, pizza, wings..." aria-label="Search menu items" data-menu-search>
+            <button type="button" class="search-clear" aria-label="Clear search" data-search-clear hidden>
+              <ion-icon name="close-circle" aria-hidden="true"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Filter menu by category" data-filter-tabs>
+            <!-- Rendered by app.js -->
+          </div>
+
+          <div class="menu-meta-bar">
+            <p class="menu-count" data-menu-count>Showing 15 dishes</p>
+            <button type="button" class="inline-cart-chip" data-cart-open>
+              <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+              <span data-inline-cart-summary>Cart (0) · $0.00</span>
+            </button>
+          </div>
+        </div>
+
+        <ul class="menu-grid" data-menu-grid>
+          <!-- Rendered by app.js -->
+        </ul>
+
+        <div class="empty-state" data-menu-empty hidden>
+          <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+          <h3>No matching dishes found</h3>
+          <p>Try a different keyword or reset the category filter to browse our full menu.</p>
+          <button type="button" class="btn btn-primary btn-sm" data-reset-menu>Show All Dishes</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT & WORKING HOURS -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+
+        <div class="about-copy" data-reveal>
+          <div class="about-eyebrow-row">
+            <p class="eyebrow">About &amp; Hours</p>
+            <span class="status-pill" data-open-status>Checking hours...</span>
+          </div>
+
+          <h2 class="section-title" id="about-heading">
+            Six Days a Week of Unforgettable Crunch
+          </h2>
+
+          <p class="about-lead">
+            Born in Piliyandala, Crispy pairs six-hour buttermilk brining with 24-hour cold-fermented pizza dough and locally sourced produce—crafted fresh for every single order.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-tile">
+              <strong>100%</strong>
+              <span>Fresh Ingredients</span>
+            </div>
+            <div class="stat-tile">
+              <strong>6 hrs</strong>
+              <span>Buttermilk Brine</span>
+            </div>
+            <div class="stat-tile">
+              <strong>24 hrs</strong>
+              <span>Cold Dough Rise</span>
+            </div>
+          </div>
+
+          <ul class="hours-list" data-schedule-list>
+            <li class="hours-row" data-schedule-days="1,2,3,4,5">
+              <span class="hours-day">Monday – Friday</span>
+              <span class="hours-divider" aria-hidden="true"></span>
+              <span class="hours-time">04:00 PM – 12:00 AM</span>
+            </li>
+            <li class="hours-row" data-schedule-days="6">
+              <span class="hours-day">Saturday</span>
+              <span class="hours-divider" aria-hidden="true"></span>
+              <span class="hours-time">07:00 AM – 12:00 PM</span>
+            </li>
+            <li class="hours-row" data-schedule-days="0">
+              <span class="hours-day">Sunday</span>
+              <span class="hours-divider" aria-hidden="true"></span>
+              <span class="hours-time">Closed</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-media" data-reveal>
+          <figure class="about-photo">
+            <img src="./assets/images/schedule-banner.jpg" width="960" height="640" loading="lazy" alt="Crispy dining room and kitchen" class="img-cover">
+          </figure>
+
+          <div class="location-card">
+            <div class="location-icon">
+              <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <div>
+              <p class="location-kicker">Visit Us</p>
+              <address class="location-address">318/01/01, Lihini Gardens, Gonamadiththa, Piliyandala</address>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- KITCHEN JOURNAL -->
+    <section class="section journal-section" id="journal" aria-labelledby="journal-heading">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Kitchen Journal</p>
+          <h2 class="section-title" id="journal-heading">Recipes &amp; Crispy Stories</h2>
+        </div>
+
+        <ul class="journal-grid" data-blog-grid>
+          <!-- Rendered by app.js -->
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- TABLE RESERVATION -->
+    <section class="section reservation-section" id="reservation" aria-labelledby="reservation-heading">
+      <div class="container">
+
+        <div class="reservation-shell" data-reveal>
+          <div class="reservation-visual">
+            <img src="./assets/images/reservation-banner.jpg" width="630" height="730" loading="lazy" alt="Warm dining table at Crispy" class="img-cover">
+            <div class="reservation-visual-overlay">
+              <p class="eyebrow eyebrow-light">Dine With Us</p>
+              <h3 class="reservation-overlay-title">Save your seat for dinner, celebrations, or weekend cravings.</h3>
+              <div class="reservation-contact-pills">
+                <a href="tel:+94766889001" class="contact-pill">
+                  <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+                  <span>+94 76 688 9001</span>
+                </a>
+                <a href="mailto:hello@crispy.com" class="contact-pill">
+                  <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+                  <span>hello@crispy.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="reservation-form-panel">
+            <p class="eyebrow">Table Booking</p>
+            <h2 class="section-title" id="reservation-heading">Make a Reservation</h2>
+            <p class="reservation-subtitle">
+              Choose your party size, date, and preferred time slot. Instant confirmation with no booking fees.
+            </p>
+
+            <form class="booking-form" data-booking-form novalidate>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="res-name">Full Name</label>
+                  <div class="input-box">
+                    <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+                    <input id="res-name" type="text" name="guestName" placeholder="Alex Perera" autocomplete="name" required>
+                  </div>
+                  <span class="field-error" data-error-for="guestName"></span>
+                </div>
+
+                <div class="field">
+                  <label for="res-phone">Phone Number</label>
+                  <div class="input-box">
+                    <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+                    <input id="res-phone" type="tel" name="phone" placeholder="076 688 9001" autocomplete="tel" required>
+                  </div>
+                  <span class="field-error" data-error-for="phone"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="res-guests">Party Size</label>
+                  <div class="input-box">
+                    <ion-icon name="people-outline" aria-hidden="true"></ion-icon>
+                    <select id="res-guests" name="guests" required>
+                      <option value="">Guests</option>
+                      <option value="1">1 Person</option>
+                      <option value="2">2 People</option>
+                      <option value="3">3 People</option>
+                      <option value="4">4 People</option>
+                      <option value="5">5 People</option>
+                      <option value="6">6 People</option>
+                      <option value="8">8 People</option>
+                      <option value="10">10+ Group</option>
+                    </select>
+                  </div>
+                  <span class="field-error" data-error-for="guests"></span>
+                </div>
+
+                <div class="field">
+                  <label for="res-date">Date</label>
+                  <div class="input-box">
+                    <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+                    <input id="res-date" type="date" name="date" required data-booking-date>
+                  </div>
+                  <span class="field-error" data-error-for="date"></span>
+                </div>
+
+                <div class="field">
+                  <label for="res-time">Time Slot</label>
+                  <div class="input-box">
+                    <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                    <select id="res-time" name="time" required data-booking-time>
+                      <option value="">Select Time</option>
+                    </select>
+                  </div>
+                  <span class="field-error" data-error-for="time"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="res-notes">Special Requests <span>(optional)</span></label>
+                <div class="input-box">
+                  <ion-icon name="chatbubble-ellipses-outline" aria-hidden="true"></ion-icon>
+                  <input id="res-notes" type="text" name="notes" placeholder="Birthday table, window seat, dietary notes..." autocomplete="off">
+                </div>
+              </div>
+
+              <div class="booking-form-footer">
+                <button type="submit" class="btn btn-primary">
+                  <span>Confirm Reservation</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </button>
+                <button type="button" class="text-link-btn" data-open-modal="activity">
+                  My Bookings (<span data-booking-count>0</span>)
+                </button>
+              </div>
+            </form>
+
+            <div class="booking-confirmation" data-booking-confirmation hidden aria-live="polite"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-logo footer-logo" aria-label="Crispy home">
+            <img src="./assets/images/logo.svg" width="144" height="50" loading="lazy" alt="Crispy">
+          </a>
+          <p class="footer-tagline">
+            Bringing bold crunch and fresh flavors to your table in Piliyandala. Subscribe for 10% off your first online order.
+          </p>
+
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <input type="email" name="email_address" placeholder="Enter your email" autocomplete="email" aria-label="Email address" required>
+            <button type="submit" class="btn btn-primary btn-sm" aria-label="Subscribe">
+              <span>Join</span>
+              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </button>
+          </form>
+          <p class="newsletter-feedback" data-newsletter-feedback aria-live="polite"></p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Order Online</a></li>
+            <li><a href="#categories">Popular Categories</a></li>
+            <li><a href="#offers" data-open-modal="offers">Special Offers</a></li>
+            <li><a href="#journal">Kitchen Journal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Menu</h3>
+          <ul class="footer-links footer-links-2col">
+            <li><a href="#menu" data-product-filter="burger">Classic Burgers</a></li>
+            <li><a href="#menu" data-product-filter="chicken">Chicken Delights</a></li>
+            <li><a href="#menu" data-product-filter="pizza">Fresh Pizzas</a></li>
+            <li><a href="#menu" data-product-filter="seafoods">Seafoods</a></li>
+            <li><a href="#menu" data-product-filter="chicken" data-product-search="Wings">Spicy Wings</a></li>
+            <li><a href="#menu" data-product-filter="bread" data-product-search="Garlic">Garlic Bread</a></li>
+            <li><a href="#menu" data-product-filter="coffee" data-product-search="Brownie">Fudge Brownies</a></li>
+            <li><a href="#menu" data-product-filter="coffee">Iced Coffee</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:+94766889001" class="footer-phone">+94 76 688 9001</a>
+            <a href="mailto:hello@crispy.com" class="footer-email">hello@crispy.com</a>
+            <address class="footer-address">
+              318/01/01, Lihini Gardens,<br>
+              Gonamadiththa, Piliyandala.
+            </address>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2024–2026 poornithayasas. All rights reserved.</p>
+        <ul class="footer-legal">
+          <li><a href="#settings" data-open-modal="privacy">Settings &amp; Privacy</a></li>
+          <li><a href="#faqs" data-open-modal="faqs">FAQs</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+        </ul>
+      </div>
+
+    </div>
   </footer>
 
+  <!-- CART DRAWER -->
+  <div class="modal-backdrop" data-backdrop></div>
 
+  <aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart" aria-hidden="true">
+    <div class="panel-header">
+      <div>
+        <p class="eyebrow">Your Order</p>
+        <h2 class="panel-title">Crispy Cart</h2>
+      </div>
+      <button type="button" class="icon-btn" aria-label="Close cart" data-cart-close>
+        <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+      </button>
+    </div>
 
+    <div class="drawer-body" data-cart-body></div>
+    <div class="drawer-footer" data-cart-footer></div>
+  </aside>
 
+  <!-- SHARED MODAL -->
+  <div class="app-modal" data-app-modal role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="panel-header">
+        <div>
+          <p class="eyebrow" data-modal-eyebrow>Crispy</p>
+          <h2 class="panel-title" id="modal-title" data-modal-title>Details</h2>
+        </div>
+        <button type="button" class="icon-btn" aria-label="Close dialog" data-modal-close>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+      </div>
+      <div class="modal-body" data-modal-body></div>
+    </div>
+  </div>
 
-  <!-- 
-    - #BACK TO TOP
-  -->
+  <!-- TOASTS & BACK TO TOP -->
+  <div class="toast-region" data-toast-region aria-live="polite" aria-atomic="true"></div>
 
-  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
-    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  <a href="#top" class="back-top-btn" aria-label="Back to top" data-back-top-btn>
+    <ion-icon name="chevron-up-outline" aria-hidden="true"></ion-icon>
   </a>
 
+  <!-- MODULAR SCRIPTS -->
+  <script src="./assets/js/data.js" defer></script>
+  <script src="./assets/js/store.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
 
-
-
-
-  <!-- 
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!-- 
-    - ionicon link
-  -->
+  <!-- IONICONS -->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
